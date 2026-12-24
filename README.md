@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/animated/banner.svg" alt="AI in One Page: From Agents to GPUs, a visual field guide" width="100%">
+<a href="https://ashishpatel26.github.io/agentic-ai-visual-guide/"><img src="images/animated/banner.svg" alt="AI in One Page: From Agents to GPUs, a visual field guide" width="100%"></a>
 
 # Agentic AI Visual Guide
 
@@ -13,12 +13,16 @@
 [![GitHub stars](https://img.shields.io/github/stars/ashishpatel26/agentic-ai-visual-guide?style=flat&logo=github&color=c2410c)](https://github.com/ashishpatel26/agentic-ai-visual-guide/stargazers)
 [![From the maker of 500 AI Agents Projects](https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=flat&label=From%20the%20maker%20of%20500%20AI%20Agents%20Projects&color=15803d)](https://github.com/ashishpatel26/500-AI-Agents-Projects)
 
-[![Read online](https://img.shields.io/badge/Read%20online-6d28d9?style=for-the-badge)](#explore-the-9-parts)
+[![Read online](https://img.shields.io/badge/Read%20online-6d28d9?style=for-the-badge)](https://ashishpatel26.github.io/agentic-ai-visual-guide/)
 [![Download PDF](https://img.shields.io/badge/Download%20PDF-be123c?style=for-the-badge)](VisualGuide_of_AgenticAI.pdf)
 [![Interview questions](https://img.shields.io/badge/Interview%20questions-0f766e?style=for-the-badge)](interview-questions.md)
 [![Glossary](https://img.shields.io/badge/Glossary-1d4ed8?style=for-the-badge)](glossary.md)
 
 </div>
+
+## Read it like a real book
+
+**[Open the book in your browser](https://ashishpatel26.github.io/agentic-ai-visual-guide/)**: turn the pages, jump between parts with the coloured tabs, search every topic, and download the PDF in one click.
 
 ## See it in motion
 

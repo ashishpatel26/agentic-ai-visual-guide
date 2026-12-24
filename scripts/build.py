@@ -6,6 +6,7 @@
 
 Run from anywhere:  uv run scripts/build.py
 """
+import json
 import re
 from html import escape
 from pathlib import Path
@@ -104,6 +105,55 @@ def build_banner(doc, path):
     page.get_pixmap().save(path)
 
 
+def build_site(doc, parts, images):
+    """Page list, texts and links for the website reader (index.html)."""
+    width, height = doc[0].rect.width, doc[0].rect.height
+    topics = {t["page"]: t for p in parts for t in p["topics"]}
+    starts = [p["topics"][0]["page"] - 1 for p in parts]
+    ends = [p["topics"][-1]["page"] for p in parts]
+    (ROOT / "images/pages").mkdir(exist_ok=True)
+    pages = []
+    for page in doc:
+        n = page.number + 1
+        entry = {"links": []}
+        for link in page.get_links():
+            if link["kind"] in (pymupdf.LINK_GOTO, pymupdf.LINK_NAMED):
+                r = link["from"]
+                box = (r.x0 / width, r.y0 / height, r.width / width, r.height / height)
+                entry["links"].append([round(100 * v, 2) for v in box] + [link["page"] + 1])
+        if n in topics:
+            t = topics[n]
+            entry |= {"img": images[n], "title": t["title"], "line": t["line"], "text": [t[k] for k in LABELS]}
+            if n in NOTES:
+                entry["note"] = NOTES[n].replace("**", "")
+            entry["alt"] = f"{t['title']}. {t['line']} " + " ".join(f"{k}: {t[k]}" for k in LABELS)
+        else:
+            image = f"images/pages/{n:03d}.png"
+            save_png(page, ROOT / image)
+            texts = [r[3] for r in lines(page) if r[1] < 950]
+            title = "Cover" if n == 1 else parts[starts.index(n)]["title"] if n in starts else texts[0]
+            entry |= {"img": image, "title": title, "alt": " ".join(texts)}
+        pages.append(entry)
+
+    def colour(n):  # every part cover is one flat colour
+        return "#%02x%02x%02x" % doc[n - 1].get_pixmap(clip=pymupdf.Rect(10, 900, 14, 904)).pixel(1, 1)
+
+    book = {
+        "pages": pages,
+        "parts": [
+            {"title": p["title"], "page": a, "end": b, "color": colour(a)} for p, a, b in zip(parts, starts, ends)
+        ],
+        "extras": [
+            {"title": "Glossary", "page": 143, "end": 146, "color": "#0e1626"},
+            {"title": "Interview questions", "page": 147, "end": 150, "color": "#0e1626"},
+        ],
+    }
+    assert pages[142]["title"] == "Glossary" and pages[146]["title"] == "Interview Questions"
+    assert all((ROOT / p["img"]).exists() for p in pages)
+    assert sum(len(p["links"]) for p in pages) == 139
+    write(ROOT / "site/book.js", "const BOOK = " + json.dumps(book, ensure_ascii=False, separators=(",", ":")) + ";")
+
+
 def part_file(n, part):
     return f"{n}-{slug(part['title'].replace(',', ''))}.md"
 
@@ -124,7 +174,7 @@ def main():
     build_banner(doc, ROOT / "images/banner.png")
 
     files = [part_file(n, p) for n, p in enumerate(parts, 1)]
-    toc, number = [], 0
+    toc, number, images = [], 0, {}
     for i, part in enumerate(parts):
         n = i + 1
         nav = ["[Home](../README.md)"]
@@ -145,6 +195,7 @@ def main():
             save_png(doc[t["page"] - 1], ROOT / image)
             animated = f"images/animated/{slug(t['title'])}.svg"  # made by animate.py for a few topics
             shown = animated if (ROOT / animated).exists() else image
+            images[t["page"]] = shown
             alt = escape(f"{t['title']}: {t['line']}")
             md += [
                 "---",
@@ -177,6 +228,8 @@ def main():
         "# Interview Questions\n\n[Home](README.md)\n\nTry to answer first, then open each one to check.\n\n"
         + "\n\n".join(f"<details>\n<summary><b>{escape(q, False)}</b></summary>\n\n{a}\n\n</details>" for q, a in questions),
     )
+
+    build_site(doc, parts, images)
 
     readme = ROOT / "README.md"
     text, hits = re.subn(

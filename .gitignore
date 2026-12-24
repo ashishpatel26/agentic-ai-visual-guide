@@ -1,2 +1,3 @@
 .remember/
 __pycache__/
+.playwright-mcp/

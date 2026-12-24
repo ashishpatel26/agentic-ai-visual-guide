@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI in One Page: From Agents to GPUs, by Ashish Patel</title>
+<meta name="description" content="Read the whole book online: 128 AI topics, from tokens and RAG to agents, model training and GPUs. One page and one picture each. Free PDF download.">
+<link rel="canonical" href="https://ashishpatel26.github.io/agentic-ai-visual-guide/">
+<meta property="og:type" content="book">
+<meta property="og:title" content="AI in One Page: From Agents to GPUs">
+<meta property="og:description" content="128 AI topics, one page and one picture each. Read online or download the free PDF.">
+<meta property="og:url" content="https://ashishpatel26.github.io/agentic-ai-visual-guide/">
+<meta property="og:image" content="https://ashishpatel26.github.io/agentic-ai-visual-guide/images/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#080e1c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 14l13 5-13 6-13-6z' fill='%232cc4e8'/%3E%3Cpath d='M16 6l13 6-13 6-13-6z' fill='%239b6bff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap">
+<link rel="stylesheet" href="site/style.css">
+<script src="site/book.js" defer></script>
+<script src="site/app.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="name" href="#1">AI in One Page</a>
+  <nav aria-label="Book">
+    <button type="button" id="open-contents">Contents</button>
+    <a class="wide" href="https://github.com/ashishpatel26/agentic-ai-visual-guide">GitHub</a>
+    <a class="download" href="VisualGuide_of_AgenticAI.pdf" download="AI-in-One-Page.pdf">Download PDF</a>
+  </nav>
+</header>
+
+<main>
+  <div id="book">
+    <div class="page left" id="left"></div>
+    <div class="page right" id="right"></div>
+    <section class="note" id="intro">
+      <h1>128 AI topics, one page and one picture each</h1>
+      <p>From your first token to agents, model training and GPUs, in plain English. Read the whole book here, or keep a copy.</p>
+      <p class="actions">
+        <button type="button" class="primary" id="start">Open the book</button>
+        <a class="secondary" href="VisualGuide_of_AgenticAI.pdf" download="AI-in-One-Page.pdf">Download PDF</a>
+      </p>
+      <p class="small">First edition by Ashish Patel. 150 pages, 6.9 MB, free under CC BY 4.0.</p>
+    </section>
+    <section class="note" id="outro" hidden>
+      <h2>You reached the last page</h2>
+      <p>Keep this edition, share it, or tell us what to fix in the next one.</p>
+      <p class="actions">
+        <a class="primary" href="VisualGuide_of_AgenticAI.pdf" download="AI-in-One-Page.pdf">Download PDF</a>
+        <a class="secondary" href="https://github.com/ashishpatel26/agentic-ai-visual-guide">Star it on GitHub</a>
+      </p>
+      <p class="small"><a href="https://github.com/ashishpatel26/agentic-ai-visual-guide/issues/new/choose">Report a mistake or suggest a topic</a></p>
+    </section>
+    <nav id="tabs" aria-label="Parts"></nav>
+  </div>
+  <section id="text" aria-label="Page text"></section>
+  <noscript><p class="noscript">The page-turning reader needs JavaScript. You can still <a href="VisualGuide_of_AgenticAI.pdf">open the PDF</a> or <a href="https://github.com/ashishpatel26/agentic-ai-visual-guide">read it on GitHub</a>.</p></noscript>
+</main>
+
+<footer>
+  <button type="button" id="prev" aria-label="Previous page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+  <input type="range" id="slider" min="1" max="150" value="1" aria-label="Go to page">
+  <output id="where" aria-live="polite"></output>
+  <button type="button" id="next" aria-label="Next page">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+</footer>
+
+<dialog id="contents" aria-labelledby="contents-title">
+  <div class="bar">
+    <h2 id="contents-title">Contents</h2>
+    <button type="button" id="close-contents">Close</button>
+  </div>
+  <input type="search" id="find" placeholder="Find a topic, for example LoRA" aria-label="Find a topic">
+  <div id="list"></div>
+</dialog>
+</body>
+</html>
