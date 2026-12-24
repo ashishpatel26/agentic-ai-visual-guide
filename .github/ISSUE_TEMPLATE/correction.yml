@@ -1,0 +1,22 @@
+name: Correction
+description: Report a mistake in a topic, picture, glossary term or answer
+title: "Correction: "
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic or page
+      placeholder: KV Cache, PDF page 86
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (optional)
+      placeholder: Link to a paper or official docs

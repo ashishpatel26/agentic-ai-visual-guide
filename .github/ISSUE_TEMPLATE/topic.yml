@@ -1,0 +1,17 @@
+name: Topic request
+description: Suggest a topic for the guide
+title: "Topic: "
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong here?
+      description: Who needs it, and what do people usually get wrong about it?
+    validations:
+      required: true

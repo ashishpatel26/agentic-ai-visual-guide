@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+type: dataset
+title: "AI in One Page: From Agents to GPUs"
+abstract: "A visual guide to 128 AI topics, from LLM basics and agents to model training and GPUs. One page and one picture each."
+authors:
+  - family-names: Patel
+    given-names: Ashish
+    alias: ashishpatel26
+version: 1.0.0
+date-released: 2026-12-24
+license: CC-BY-4.0
+repository-code: "https://github.com/ashishpatel26/agentic-ai-visual-guide"
