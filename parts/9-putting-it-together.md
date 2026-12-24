@@ -2,6 +2,8 @@
 
 Turn the pieces into decisions and a plan.
 
+<img src="../images/parts/9-putting-it-together.png" width="100%" alt="">
+
 [← Part 8: GPUs and Scale](8-gpus-and-scale.md) · [Home](../README.md)
 
 - [End-to-end System Blueprint](#end-to-end-system-blueprint)

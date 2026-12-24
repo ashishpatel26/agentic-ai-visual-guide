@@ -19,7 +19,8 @@ Please do not edit `parts/`, `images/`, `glossary.md`, `interview-questions.md` 
 To rebuild the generated files and check every local link, install [uv](https://docs.astral.sh/uv/) and run:
 
 ```bash
-uv run scripts/build.py
+uv run scripts/animate.py   # animated banner and cards
+uv run scripts/build.py     # pages, pictures and link check
 ```
 
 By contributing, you agree that your work is shared under [CC BY 4.0](LICENSE).

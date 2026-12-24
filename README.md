@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/banner.png" alt="AI in One Page: From Agents to GPUs, a visual field guide" width="100%">
+<img src="images/animated/banner.svg" alt="AI in One Page: From Agents to GPUs, a visual field guide" width="100%">
 
 # Agentic AI Visual Guide
 
@@ -10,27 +10,52 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-1d4ed8)](LICENSE)
 [![Topics](https://img.shields.io/badge/topics-128-6d28d9)](#all-128-topics)
-[![GitHub stars](https://img.shields.io/github/stars/ashishpatel26/agentic-ai-visual-guide?style=flat&color=c2410c)](https://github.com/ashishpatel26/agentic-ai-visual-guide/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/ashishpatel26/agentic-ai-visual-guide?style=flat&logo=github&color=c2410c)](https://github.com/ashishpatel26/agentic-ai-visual-guide/stargazers)
 [![From the maker of 500 AI Agents Projects](https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=flat&label=From%20the%20maker%20of%20500%20AI%20Agents%20Projects&color=15803d)](https://github.com/ashishpatel26/500-AI-Agents-Projects)
 
-[**Read online**](#all-128-topics) · [**Download the PDF**](VisualGuide_of_AgenticAI.pdf) · [**Interview questions**](interview-questions.md) · [**Glossary**](glossary.md)
+[![Read online](https://img.shields.io/badge/Read%20online-6d28d9?style=for-the-badge)](#explore-the-9-parts)
+[![Download PDF](https://img.shields.io/badge/Download%20PDF-be123c?style=for-the-badge)](VisualGuide_of_AgenticAI.pdf)
+[![Interview questions](https://img.shields.io/badge/Interview%20questions-0f766e?style=for-the-badge)](interview-questions.md)
+[![Glossary](https://img.shields.io/badge/Glossary-1d4ed8?style=for-the-badge)](glossary.md)
 
 </div>
 
-## A quick look
+## See it in motion
 
-Click a card to open its topic.
+Six of the 128 pages, animated. Click a card to open its topic.
 
 <table>
   <tr>
-    <td width="33%"><a href="parts/3-agentic-ai.md#agent-loop"><img src="images/029-agent-loop.png" alt="Agent Loop: think, act, look at the result, and repeat"></a></td>
-    <td width="33%"><a href="parts/2-rag-and-context.md#rag"><img src="images/013-rag.png" alt="RAG: retrieve useful text first, then let the model answer from it"></a></td>
-    <td width="33%"><a href="parts/3-agentic-ai.md#mcp"><img src="images/031-mcp.png" alt="MCP: a common way to plug tools into AI apps"></a></td>
+    <td width="33%"><a href="parts/3-agentic-ai.md#agent-loop"><img src="images/animated/agent-loop.svg" alt="Agent Loop: think, act, look at the result, and repeat"></a></td>
+    <td width="33%"><a href="parts/2-rag-and-context.md#rag"><img src="images/animated/rag.svg" alt="RAG: retrieve useful text first, then let the model answer from it"></a></td>
+    <td width="33%"><a href="parts/3-agentic-ai.md#mcp"><img src="images/animated/mcp.svg" alt="MCP: a common way to plug tools into AI apps"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="parts/4-agentic-ai-architecture.md#reference-architecture"><img src="images/047-reference-architecture.png" alt="Reference Architecture: the main layers of a production agent system"></a></td>
-    <td width="33%"><a href="parts/5-production-and-safety.md#prompt-injection"><img src="images/061-prompt-injection.png" alt="Prompt Injection: hidden instructions in content trick the model"></a></td>
-    <td width="33%"><a href="parts/6-faster-cheaper-inference.md#speculative-decoding"><img src="images/084-speculative-decoding.png" alt="Speculative Decoding: a small model guesses, the big model checks"></a></td>
+    <td width="33%"><a href="parts/4-agentic-ai-architecture.md#reference-architecture"><img src="images/animated/reference-architecture.svg" alt="Reference Architecture: the main layers of a production agent system"></a></td>
+    <td width="33%"><a href="parts/5-production-and-safety.md#prompt-injection"><img src="images/animated/prompt-injection.svg" alt="Prompt Injection: hidden instructions in content trick the model"></a></td>
+    <td width="33%"><a href="parts/6-faster-cheaper-inference.md#speculative-decoding"><img src="images/animated/speculative-decoding.svg" alt="Speculative Decoding: a small model guesses, the big model checks"></a></td>
+  </tr>
+</table>
+
+## Explore the 9 parts
+
+Each part builds on the one before.
+
+<table>
+  <tr>
+    <td width="33%"><a href="parts/1-llm-basics.md"><img src="images/parts/1-llm-basics.png" alt="Part 1: LLM Basics. The words you need before anything else."></a></td>
+    <td width="33%"><a href="parts/2-rag-and-context.md"><img src="images/parts/2-rag-and-context.png" alt="Part 2: RAG and Context. Giving the model the right facts at the right time."></a></td>
+    <td width="33%"><a href="parts/3-agentic-ai.md"><img src="images/parts/3-agentic-ai.png" alt="Part 3: Agentic AI. Models that plan, use tools and finish tasks."></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="parts/4-agentic-ai-architecture.md"><img src="images/parts/4-agentic-ai-architecture.png" alt="Part 4: Agentic AI Architecture. How the pieces fit, and the practices that keep them safe."></a></td>
+    <td width="33%"><a href="parts/5-production-and-safety.md"><img src="images/parts/5-production-and-safety.png" alt="Part 5: Production and Safety. Measure, protect and run AI systems."></a></td>
+    <td width="33%"><a href="parts/6-faster-cheaper-inference.md"><img src="images/parts/6-faster-cheaper-inference.png" alt="Part 6: Faster, Cheaper Inference. Serve answers with less money and less waiting."></a></td>
+  </tr>
+  <tr>
+    <td width="33%"><a href="parts/7-model-training.md"><img src="images/parts/7-model-training.png" alt="Part 7: Model Training. How a model learns, from raw data to a tuned assistant."></a></td>
+    <td width="33%"><a href="parts/8-gpus-and-scale.md"><img src="images/parts/8-gpus-and-scale.png" alt="Part 8: GPUs and Scale. The hardware, and how to spread work across it."></a></td>
+    <td width="33%"><a href="parts/9-putting-it-together.md"><img src="images/parts/9-putting-it-together.png" alt="Part 9: Putting It Together. Turn the pieces into decisions and a plan."></a></td>
   </tr>
 </table>
 
@@ -47,7 +72,7 @@ Click a card to open its topic.
 
 ## All 128 topics
 
-Each part builds on the one before. Open a part to see its topics.
+Open a part to see its topics.
 
 <!-- topics:start -->
 

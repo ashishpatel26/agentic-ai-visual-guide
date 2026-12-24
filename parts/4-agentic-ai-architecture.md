@@ -2,6 +2,8 @@
 
 How the pieces fit, and the practices that keep them safe.
 
+<img src="../images/parts/4-agentic-ai-architecture.png" width="100%" alt="">
+
 [← Part 3: Agentic AI](3-agentic-ai.md) · [Home](../README.md) · [Part 5: Production and Safety →](5-production-and-safety.md)
 
 - [Reference Architecture](#reference-architecture)
@@ -19,7 +21,7 @@ How the pieces fit, and the practices that keep them safe.
 
 The main layers of a production agent system.
 
-<a href="../images/047-reference-architecture.png"><img src="../images/047-reference-architecture.png" width="560" alt="Reference Architecture: The main layers of a production agent system."></a>
+<a href="../images/047-reference-architecture.png"><img src="../images/animated/reference-architecture.svg" width="560" alt="Reference Architecture: The main layers of a production agent system."></a>
 
 <details>
 <summary>Text version</summary>

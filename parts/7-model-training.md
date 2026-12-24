@@ -2,6 +2,8 @@
 
 How a model learns, from raw data to a tuned assistant.
 
+<img src="../images/parts/7-model-training.png" width="100%" alt="">
+
 [← Part 6: Faster, Cheaper Inference](6-faster-cheaper-inference.md) · [Home](../README.md) · [Part 8: GPUs and Scale →](8-gpus-and-scale.md)
 
 - [Data Collection and Cleaning](#data-collection-and-cleaning)

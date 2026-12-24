@@ -2,6 +2,8 @@
 
 The hardware, and how to spread work across it.
 
+<img src="../images/parts/8-gpus-and-scale.png" width="100%" alt="">
+
 [← Part 7: Model Training](7-model-training.md) · [Home](../README.md) · [Part 9: Putting It Together →](9-putting-it-together.md)
 
 - [CPU vs GPU](#cpu-vs-gpu)

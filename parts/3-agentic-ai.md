@@ -2,6 +2,8 @@
 
 Models that plan, use tools and finish tasks.
 
+<img src="../images/parts/3-agentic-ai.png" width="100%" alt="">
+
 [← Part 2: RAG and Context](2-rag-and-context.md) · [Home](../README.md) · [Part 4: Agentic AI Architecture →](4-agentic-ai-architecture.md)
 
 - [AI Agent](#ai-agent)
@@ -65,7 +67,7 @@ Fixed steps in code, or steps chosen by the model.
 
 Think, act, look at the result, and repeat.
 
-<a href="../images/029-agent-loop.png"><img src="../images/029-agent-loop.png" width="560" alt="Agent Loop: Think, act, look at the result, and repeat."></a>
+<a href="../images/029-agent-loop.png"><img src="../images/animated/agent-loop.svg" width="560" alt="Agent Loop: Think, act, look at the result, and repeat."></a>
 
 <details>
 <summary>Text version</summary>
@@ -99,7 +101,7 @@ The model asks your code to run a function.
 
 Model Context Protocol: a common way to plug tools into AI apps.
 
-<a href="../images/031-mcp.png"><img src="../images/031-mcp.png" width="560" alt="MCP: Model Context Protocol: a common way to plug tools into AI apps."></a>
+<a href="../images/031-mcp.png"><img src="../images/animated/mcp.svg" width="560" alt="MCP: Model Context Protocol: a common way to plug tools into AI apps."></a>
 
 <details>
 <summary>Text version</summary>

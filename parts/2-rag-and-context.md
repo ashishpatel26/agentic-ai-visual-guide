@@ -2,6 +2,8 @@
 
 Giving the model the right facts at the right time.
 
+<img src="../images/parts/2-rag-and-context.png" width="100%" alt="">
+
 [← Part 1: LLM Basics](1-llm-basics.md) · [Home](../README.md) · [Part 3: Agentic AI →](3-agentic-ai.md)
 
 - [RAG](#rag)
@@ -25,7 +27,7 @@ Giving the model the right facts at the right time.
 
 Retrieve useful text first, then let the model answer from it.
 
-<a href="../images/013-rag.png"><img src="../images/013-rag.png" width="560" alt="RAG: Retrieve useful text first, then let the model answer from it."></a>
+<a href="../images/013-rag.png"><img src="../images/animated/rag.svg" width="560" alt="RAG: Retrieve useful text first, then let the model answer from it."></a>
 
 <details>
 <summary>Text version</summary>

@@ -2,6 +2,8 @@
 
 Measure, protect and run AI systems.
 
+<img src="../images/parts/5-production-and-safety.png" width="100%" alt="">
+
 [← Part 4: Agentic AI Architecture](4-agentic-ai-architecture.md) · [Home](../README.md) · [Part 6: Faster, Cheaper Inference →](6-faster-cheaper-inference.md)
 
 - [Evals](#evals)
@@ -129,7 +131,7 @@ Checks that block unsafe input, output or actions.
 
 Hidden instructions in content trick the model.
 
-<a href="../images/061-prompt-injection.png"><img src="../images/061-prompt-injection.png" width="560" alt="Prompt Injection: Hidden instructions in content trick the model."></a>
+<a href="../images/061-prompt-injection.png"><img src="../images/animated/prompt-injection.svg" width="560" alt="Prompt Injection: Hidden instructions in content trick the model."></a>
 
 <details>
 <summary>Text version</summary>

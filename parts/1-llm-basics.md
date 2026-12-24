@@ -2,6 +2,8 @@
 
 The words you need before anything else.
 
+<img src="../images/parts/1-llm-basics.png" width="100%" alt="">
+
 [Home](../README.md) · [Part 2: RAG and Context →](2-rag-and-context.md)
 
 - [AI vs ML vs GenAI](#ai-vs-ml-vs-genai)

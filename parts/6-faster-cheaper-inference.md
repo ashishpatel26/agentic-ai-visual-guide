@@ -2,6 +2,8 @@
 
 Serve answers with less money and less waiting.
 
+<img src="../images/parts/6-faster-cheaper-inference.png" width="100%" alt="">
+
 [← Part 5: Production and Safety](5-production-and-safety.md) · [Home](../README.md) · [Part 7: Model Training →](7-model-training.md)
 
 - [Context Trimming](#context-trimming)
@@ -248,7 +250,7 @@ Same maths, same answer. It just moves much less data inside the GPU.
 
 A small model guesses the next few tokens. The big model checks them in one go.
 
-<a href="../images/084-speculative-decoding.png"><img src="../images/084-speculative-decoding.png" width="560" alt="Speculative Decoding: A small model guesses the next few tokens. The big model checks them in one go."></a>
+<a href="../images/084-speculative-decoding.png"><img src="../images/animated/speculative-decoding.svg" width="560" alt="Speculative Decoding: A small model guesses the next few tokens. The big model checks them in one go."></a>
 
 <details>
 <summary>Text version</summary>

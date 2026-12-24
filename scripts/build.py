@@ -87,9 +87,9 @@ def read_book(doc):
     return parts, glossary, [(q, join(a)) for q, a in questions]
 
 
-def save_png(page, path):
+def save_png(page, path, clip=None):
     zoom = WIDTH / page.rect.width
-    page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom)).save(path)
+    page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), clip=clip).save(path)
 
 
 def build_banner(doc, path):
@@ -119,7 +119,7 @@ def main():
     counts = (len(parts), total, len(glossary), len(questions))
     assert counts == (9, 128, 64, 20), f"unexpected (parts, topics, terms, questions): {counts}"
 
-    for folder in ("images", "parts"):
+    for folder in ("images", "images/parts", "parts"):
         (ROOT / folder).mkdir(exist_ok=True)
     build_banner(doc, ROOT / "images/banner.png")
 
@@ -134,19 +134,23 @@ def main():
             nav.append(f"[Part {n + 1}: {parts[i + 1]['title']} →]({files[i + 1]})")
         nav = " · ".join(nav)
 
-        md = [f"# Part {n}: {part['title']}", part["line"], nav]
+        header = f"images/parts/{files[i][:-3]}.png"
+        save_png(doc[part["topics"][0]["page"] - 2], ROOT / header, clip=pymupdf.Rect(0, 0, 810, 314))
+        md = [f"# Part {n}: {part['title']}", part["line"], f'<img src="../{header}" width="100%" alt="">', nav]
         md.append("\n".join(f"- [{t['title']}](#{slug(t['title'])})" for t in part["topics"]))
         rows = ["| # | Topic | In one line |", "|--:|---|---|"]
         for t in part["topics"]:
             number += 1
             image = f"images/{number:03d}-{slug(t['title'])}.png"
             save_png(doc[t["page"] - 1], ROOT / image)
+            animated = f"images/animated/{slug(t['title'])}.svg"  # made by animate.py for a few topics
+            shown = animated if (ROOT / animated).exists() else image
             alt = escape(f"{t['title']}: {t['line']}")
             md += [
                 "---",
                 f"## {t['title']}",
                 t["line"],
-                f'<a href="../{image}"><img src="../{image}" width="560" alt="{alt}"></a>',
+                f'<a href="../{image}"><img src="../{shown}" width="560" alt="{alt}"></a>',
             ]
             if t["page"] in NOTES:
                 md.append("> " + NOTES[t["page"]])
