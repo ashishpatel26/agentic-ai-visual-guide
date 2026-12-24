@@ -11,6 +11,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/license-CC%20BY%204.0-1d4ed8)](LICENSE)
 [![Topics](https://img.shields.io/badge/topics-128-6d28d9)](#all-128-topics)
 [![GitHub stars](https://img.shields.io/github/stars/ashishpatel26/agentic-ai-visual-guide?style=flat&color=c2410c)](https://github.com/ashishpatel26/agentic-ai-visual-guide/stargazers)
+[![From the maker of 500 AI Agents Projects](https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=flat&label=From%20the%20maker%20of%20500%20AI%20Agents%20Projects&color=15803d)](https://github.com/ashishpatel26/500-AI-Agents-Projects)
 
 [**Read online**](#all-128-topics) · [**Download the PDF**](VisualGuide_of_AgenticAI.pdf) · [**Interview questions**](interview-questions.md) · [**Glossary**](glossary.md)
 
